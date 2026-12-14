@@ -24,7 +24,7 @@ This repository showcases my projects in **data analysis, business intelligence,
  
 ## 📂 Projects
  
-### 🥇 1. Customer & Product Insights Dashboard (E-commerce)
+### 1. Customer & Product Insights Dashboard (E-commerce)
  
 **Overview:**
 Interactive Tableau dashboards that analyze customer purchasing behavior, loyalty patterns, discount usage, and subscription adoption, supported by SQL pipelines that prepare the data. The project focuses on customer segmentation and identifying trends that help businesses improve retention and engagement.
@@ -44,7 +44,7 @@ Interactive Tableau dashboards that analyze customer purchasing behavior, loyalt
  
 ---
  
-### 🥈 2. Automated Daily Intelligence Dashboard
+### 2. Automated Daily Intelligence Dashboard
  
 **Overview:**
 An automated daily briefing site that turns 20+ RSS feeds and live market data into structured summaries, rebuilt and published every morning without manual work.
@@ -63,7 +63,7 @@ An automated daily briefing site that turns 20+ RSS feeds and live market data i
  
 ---
  
-### 🥉 3. Upworthy Headline Experiment Analysis
+### 3. Upworthy Headline Experiment Analysis
  
 **Overview:**
 An analysis of 22.7K Upworthy A/B test records (81M impressions) to understand what makes a headline win, and a ranking model that predicts winning headlines without leaking information across experiments.
@@ -80,8 +80,30 @@ An analysis of 22.7K Upworthy A/B test records (81M impressions) to understand w
 `A/B Testing` `Experiment Analysis` `Hypothesis Testing` `NLP` `Leakage-Safe Validation`
  
 ---
+
+### 4. Indian Equity Market Risk Forecaster
+
+**Overview:**
+A financial machine learning project forecasting 5-day and 21-day forward volatility across 50 NIFTY 50 constituent stocks, using historical stock data and macro-financial indicators to evaluate predictive performance and market risk.
+
+**What I did:**
+
+* Built a forecasting dataset covering **50 NIFTY 50 stocks** and five market-wide indicators: NIFTY 50, India VIX, USD/INR, Brent crude, and US 10-year Treasury yields
+* Engineered **19 predictive features** combining lagged returns, historical volatility, trading volume, daily price range, and macro-financial indicators
+* Developed and compared four forecasting models: **HAR, Ridge Regression, LightGBM, and an equal-weight Ensemble** for 5-day and 21-day forward volatility prediction
+* Implemented **5-fold expanding walk-forward validation** with horizon-sized embargoes to prevent temporal leakage, followed by evaluation on a separate locked out-of-sample test
+* Evaluated forecasting performance using **Log-RMSE and QLIKE**, including calm-versus-stressed market regime analysis and training-only bias correction experiments
+* Achieved a **4.83% reduction in 21-day Log-RMSE** using the Ensemble and a **3.60% reduction in 5-day Log-RMSE** using LightGBM compared with the HAR benchmark on the locked test
+* Applied **Diebold–Mariano tests with HAC-adjusted standard errors**, confirming statistically significant improvements over HAR for both selected models (**p < 0.001**)
+
+**Tools:** `Python` `Pandas` `NumPy` `scikit-learn` `LightGBM` `ARCH` `yfinance` `DuckDB` `Jupyter`
+
+**Key Skills:**
+`Financial Machine Learning` `Time-Series Forecasting` `Feature Engineering` `Volatility Modelling` `Walk-Forward Validation` `Ensemble Learning` `Statistical Testing` `Risk Analytics` `Model Evaluation`
+
+---
  
-### 4. Breast Cancer Prediction App
+### 5. Breast Cancer Prediction App
  
 🔗 **Live App:** [https://breast-cancer-prediction29.streamlit.app](https://breast-cancer-prediction29.streamlit.app)
  
